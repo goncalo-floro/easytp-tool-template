@@ -1,0 +1,22 @@
+{
+  "easytp": 1,
+  "id": "my-tool",
+  "name": "My tool",
+  "version": "0.1.0",
+  "description": { "pt": "O que esta ferramenta cria.", "en": "What this tool creates." },
+  "bases": {
+    "simples": { "pt": "Projeto simples", "en": "Simple project" }
+  },
+  "options": {
+    "message": {
+      "type": "text",
+      "name": { "pt": "Mensagem", "en": "Message" },
+      "default": "Olá!"
+    },
+    "notes": {
+      "type": "bool",
+      "name": { "pt": "Juntar um ficheiro de notas", "en": "Add a notes file" },
+      "default": false
+    }
+  }
+}
